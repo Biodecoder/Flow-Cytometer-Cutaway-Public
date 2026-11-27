@@ -1,0 +1,200 @@
+.fluid-readout { padding: 12px 16px; border: 1px solid var(--rule); border-radius: 8px; background: #f1f5ef; color: #173b39; }
+.fluid-readout h3 { margin: 0 0 8px; font-size: 20px; }
+.fluid-readout dl { display:grid; grid-template-columns:repeat(auto-fit,minmax(124px,1fr)); gap:8px 16px; margin:0; }
+.fluid-readout dt, .fluid-readout p { font-size:16px; }
+.fluid-readout dd { margin:2px 0; font-weight:650; font-size:18px; font-variant-numeric:tabular-nums; }
+.fluid-readout p { margin:8px 0 0; }
+.physics-facts,
+.account-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  margin: 12px 0 0;
+  padding: 12px 0;
+  border-top: 1px solid var(--rule);
+}
+.physics-facts dt,
+.physics-compare header span,
+.repeat-controls p,
+.physics-accounts small {
+  color: var(--muted);
+  font-size: 16px;
+}
+.physics-facts dd {
+  margin: 1px 0 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+.physics-facts small {
+  font-size: 16px;
+  font-weight: 400;
+}
+.repeat-controls,
+.physics-compare,
+.physics-accounts,
+.bead-reference {
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  border-radius: 5px;
+  padding: 15px 18px;
+  margin-top: 13px;
+}
+.repeat-controls,
+.physics-compare header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.repeat-controls > div {
+  margin-right: auto;
+}
+.repeat-controls h3,
+.physics-compare h3 {
+  font: 600 25px var(--display);
+}
+.physics-compare h2 {
+  font: 600 30px var(--display);
+}
+.repeat-controls label {
+  display: grid;
+  font-size: 16px;
+}
+.repeat-controls select,
+.repeat-controls button {
+  font-size: 18px;
+  border: 1px solid var(--rule);
+  background: #fffdf5;
+  border-radius: 4px;
+  padding: 6px 9px;
+}
+.repeat-controls button {
+  color: white;
+  background: var(--blue);
+  align-self: end;
+}
+.pair-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 13px;
+}
+.pair-columns article {
+  min-width: 0;
+  border-left: 3px solid #879baf;
+  padding: 6px 14px;
+}
+.pair-columns article + article {
+  border-color: var(--blue);
+}
+.pair-columns svg {
+  width: 100%;
+  max-height: 115px;
+  background: #f3f5ed;
+}
+.pair-columns p,
+.bead-reference p {
+  margin: 6px 0;
+}
+.physics-accounts summary,
+.bead-reference summary {
+  font-weight: 650;
+  cursor: pointer;
+}
+.account-grid span {
+  display: block;
+  font-size: 16px;
+}
+.benchmark-scroll {
+  overflow: auto;
+}
+.benchmark-scroll table {
+  border-collapse: collapse;
+  min-width: 480px;
+  width: 100%;
+  text-align: left;
+}
+.benchmark-scroll th,
+.benchmark-scroll td {
+  font-size: 16px;
+  padding: 5px;
+  border-bottom: 1px solid var(--rule);
+}
+.physics-compare button:focus-visible {
+  outline: 3px solid var(--blue);
+}
+@media (max-width: 650px) {
+  .pair-columns {
+    grid-template-columns: 1fr;
+  }
+  .repeat-controls {
+    padding: 12px;
+  }
+  .physics-facts {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.physics-lens {
+  position: absolute;
+  left: 12px;
+  top: 61px;
+  width: 156px;
+  padding: 7px 9px;
+  background: #fafaf2f5;
+  border: 1px solid #aeb9b2;
+  border-radius: 4px;
+  pointer-events: none;
+}
+.physics-lens svg {
+  width: 100%;
+  height: 110px;
+}
+.physics-lens h3 {
+  font: 600 20px var(--display);
+}
+.physics-lens p {
+  font-size: 16px;
+  color: #45575a;
+  line-height: 1.2;
+}
+@media (max-width: 650px) {
+  .physics-lens {
+    top: 49px;
+    left: 6px;
+    width: 113px;
+    padding: 4px 5px;
+  }
+  .physics-lens svg {
+    height: 68px;
+  }
+  .physics-lens h3 {
+    font-size: 18px;
+  }
+}
+.archived-trace {
+  margin-top: 12px;
+}
+.archive-scene {
+  height: 300px;
+  position: relative;
+  background: #f0efe6;
+  overflow: hidden;
+  margin: 8px 0;
+}
+.archive-scene svg {
+  width: auto;
+}
+.lens-scope{border-top:1px solid var(--rule);padding-top:4px}.lens-scope b,.lens-scope span{font-size:16px;line-height:1.15;display:block}.physics-lens .lens-scope svg{height:35px;background:#f1f3ed}.physics-lens .lens-scope+p{margin-top:5px}
+.physics-lens .neighbor-drop {
+  border-top: 1px solid var(--rule);
+  margin-top: 5px;
+  padding-top: 4px;
+  color: #23536c;
+}
+.jet-inspector { padding: 14px 18px; border-top: 1px solid #bdc7c1; background: #f6f7f1; color: #24332f; font-size: 16px; }
+.jet-inspector header, .jet-buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.jet-inspector h3 { margin: 0; font-size: 22px; }
+.jet-inspector p { margin: 6px 0; font-variant-numeric: tabular-nums; }
+.jet-inspector .jet-buttons button { font: inherit; font-size: 18px; cursor: pointer; padding: 5px 10px; }
+.jet-inspector .jet-buttons button:disabled { cursor: default; }
+.jet-readout { color: #344e4b; overflow-wrap: anywhere; }

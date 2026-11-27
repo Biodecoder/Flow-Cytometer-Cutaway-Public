@@ -1,0 +1,299 @@
+{
+  "file": "max/sample002.fcs",
+  "sha256": "7f5e970121e198cc3ea764352603d1170906699b383c5d7ee7be4663fe9067e8",
+  "events": 33223,
+  "retained": 28339,
+  "gain": "750",
+  "date": "18-FEB-2018",
+  "lot": "AJ01",
+  "peaks": [
+    {
+      "median": 56.74221042796429,
+      "cv": 15.418918118033362,
+      "count": 3532,
+      "ratio": 0.2838735964758755
+    },
+    {
+      "median": 71.69167874147956,
+      "cv": 13.966421738755152,
+      "count": 3604,
+      "ratio": 0.3586637624484769
+    },
+    {
+      "median": 100.90350448414475,
+      "cv": 12.75307323724639,
+      "count": 3723,
+      "ratio": 0.5048065716667471
+    },
+    {
+      "median": 199.88548118735102,
+      "cv": 9.046854696668579,
+      "count": 3557,
+      "ratio": 1.0
+    },
+    {
+      "median": 410.4698380436544,
+      "cv": 6.819804835569392,
+      "count": 3468,
+      "ratio": 2.0535250264571463
+    },
+    {
+      "median": 1084.316958237171,
+      "cv": 4.055024890263375,
+      "count": 3484,
+      "ratio": 5.424690937011326
+    },
+    {
+      "median": 2738.4196342643613,
+      "cv": 3.947069507184786,
+      "count": 3458,
+      "ratio": 13.699942677165547
+    },
+    {
+      "median": 5523.158417307099,
+      "cv": 2.6911742619376464,
+      "count": 3513,
+      "ratio": 27.631613784546403
+    }
+  ],
+  "scatter": {
+    "FSCA": [
+      0.0,
+      101.0,
+      1023.0
+    ],
+    "FSCW": [
+      0.0,
+      135.0,
+      371.0
+    ]
+  },
+  "scatterAudit": {
+    "instrument": "Cytek xP3+: Rice Cytometer",
+    "all": {
+      "FSCA": {
+        "count": 33223,
+        "quantiles": [
+          0.0,
+          105.0,
+          1023.0
+        ],
+        "floorFraction": 0.1293682087710321,
+        "ceilingFraction": 0.2495259308310508,
+        "ceiling": 1023,
+        "interiorCount": 20635,
+        "interiorQuantiles": [
+          8.0,
+          95.0,
+          772.0
+        ],
+        "interiorSpread": 8.042105263157895
+      },
+      "FSCW": {
+        "count": 33223,
+        "quantiles": [
+          0.0,
+          136.0,
+          371.0
+        ],
+        "floorFraction": 0.26120458718357764,
+        "ceilingFraction": 0.00012039851909821509,
+        "ceiling": 1023,
+        "interiorCount": 24541,
+        "interiorQuantiles": [
+          14.0,
+          193.0,
+          377.0
+        ],
+        "interiorSpread": 1.8808290155440415
+      }
+    },
+    "gated": {
+      "FSCA": {
+        "count": 28339,
+        "quantiles": [
+          0.0,
+          101.0,
+          1023.0
+        ],
+        "floorFraction": 0.12308126609972123,
+        "ceilingFraction": 0.24580966159709233,
+        "ceiling": 1023,
+        "interiorCount": 17885,
+        "interiorQuantiles": [
+          8.0,
+          95.0,
+          772.0
+        ],
+        "interiorSpread": 8.042105263157895
+      },
+      "FSCW": {
+        "count": 28339,
+        "quantiles": [
+          0.0,
+          135.0,
+          371.0
+        ],
+        "floorFraction": 0.2565016408483009,
+        "ceilingFraction": 7.057412047002364e-05,
+        "ceiling": 1023,
+        "interiorCount": 21068,
+        "interiorQuantiles": [
+          13.0,
+          190.0,
+          376.0
+        ],
+        "interiorSpread": 1.9105263157894736
+      }
+    }
+  },
+  "revision": "0212f417a53b2fc76658d83b751b892f2d05f175",
+  "simulated": {
+    "seed": 911,
+    "concentration": 0.25,
+    "arrivalModel": "random",
+    "mergedCompanions": 577,
+    "events": 16384,
+    "peaks": [
+      {
+        "median": 18.353845596313477,
+        "cv": 17.969876800702835,
+        "count": 2047,
+        "ratio": 0.29098591194939644
+      },
+      {
+        "median": 23.32306480407715,
+        "cv": 16.43726256200624,
+        "count": 2042,
+        "ratio": 0.36976900812723534
+      },
+      {
+        "median": 32.97981643676758,
+        "cv": 12.76753210268371,
+        "count": 2039,
+        "ratio": 0.5228692761643412
+      },
+      {
+        "median": 63.07468795776367,
+        "cv": 10.432303982104006,
+        "count": 2049,
+        "ratio": 1
+      },
+      {
+        "median": 136.39737510681152,
+        "cv": 6.905453232302879,
+        "count": 2057,
+        "ratio": 2.162474037099422
+      },
+      {
+        "median": 324.2639226913452,
+        "cv": 5.570062646668555,
+        "count": 2060,
+        "ratio": 5.1409516747586625
+      },
+      {
+        "median": 825.4330043792725,
+        "cv": 3.2619085543127544,
+        "count": 2052,
+        "ratio": 13.086596717402744
+      },
+      {
+        "median": 1080.586576461792,
+        "cv": 2.2105044827000526,
+        "count": 2038,
+        "ratio": 17.131857666666203
+      }
+    ],
+    "scatterAudit": {
+      "FSCA": {
+        "count": 16384,
+        "quantiles": [
+          48.384401893615724,
+          56.55439376831055,
+          64.21018295288086
+        ],
+        "floorFraction": 0,
+        "ceilingFraction": null,
+        "interiorCount": 16384,
+        "interiorSpread": 0.27983291844837854
+      },
+      "FSCW": {
+        "count": 16384,
+        "quantiles": [
+          1.5271561057682068,
+          1.5908124735814686,
+          1.642028425554765
+        ],
+        "floorFraction": 0,
+        "ceilingFraction": null,
+        "interiorCount": 16384,
+        "interiorSpread": 0.07220984351973361
+      }
+    },
+    "scatter": {
+      "FSCA": [
+        48.384401893615724,
+        56.55439376831055,
+        64.21018295288086
+      ],
+      "FSCW": [
+        1.5271561057682068,
+        1.5908124735814686,
+        1.642028425554765
+      ]
+    }
+  },
+  "checks": [
+    {
+      "rank": 2,
+      "logError": 0.013243008328394354,
+      "cvError": 2.4708408232510877,
+      "cvLimit": 3.491605434688788,
+      "passed": true
+    },
+    {
+      "rank": 3,
+      "logError": 0.015268123404898786,
+      "cvError": 0.014458865437319446,
+      "cvLimit": 3.1882683093115975,
+      "passed": true
+    },
+    {
+      "rank": 4,
+      "logError": 0.0,
+      "cvError": 1.3854492854354277,
+      "cvLimit": 2.2617136741671446,
+      "passed": true
+    },
+    {
+      "rank": 5,
+      "logError": 0.022450901980947655,
+      "cvError": 0.0856483967334869,
+      "cvLimit": 2,
+      "passed": true
+    },
+    {
+      "rank": 6,
+      "logError": 0.023331478506879864,
+      "cvError": 1.5150377564051798,
+      "cvLimit": 2,
+      "passed": true
+    },
+    {
+      "rank": 7,
+      "logError": 0.019892030800085895,
+      "cvError": 0.6851609528720317,
+      "cvLimit": 2,
+      "passed": true
+    }
+  ],
+  "widthComparison": {
+    "status": "Unqualified",
+    "targetRelativeError": 0.25,
+    "measuredSpread": 1.9105263157894736,
+    "simulatedSpread": 0.07220984351973361,
+    "descriptiveRelativeDifference": 0.9622042141356766,
+    "reason": "The Cytek xP3+ files identify FSCW and its 10-bit range. They do not identify the width discriminator, time conversion or pulse samples needed to establish equivalence to interpolated absolute-threshold width."
+  },
+  "passed": true
+}

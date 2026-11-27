@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+*.blend1
+.vercel/
+.env
+.env.*
+!.env.example
+
+# Native browser-window capture. App-only crops are included in evidence.
+/evidence/safari-cell-arrival.png

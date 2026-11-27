@@ -1,0 +1,15 @@
+{
+  "jetZ": 0.8,
+  "breakY": 2.55,
+  "plateTop": 2.45,
+  "plateBottom": 2.02,
+  "mouthY": 1.53,
+  "tubePitch": 0.62,
+  "tubeRadius": 0.174,
+  "wasteRadius": 0.155,
+  "referenceFlightTicks": 58,
+  "rimThickness": 0.046,
+  "wasteRimThickness": 0.062,
+  "referenceDropRadius": 0.046,
+  "referenceVolume": 2.4
+}

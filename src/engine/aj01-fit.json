@@ -1,0 +1,151 @@
+{
+  "file": "sample001.fcs",
+  "sha256": "f0794d5d0b0ff2936e4008baad42b00214904a0ba26b3d59d60b84162ff34c52",
+  "events": 33024,
+  "retained": 28108,
+  "gain": "850",
+  "date": "02-MAR-2018",
+  "lot": "AJ01",
+  "peaks": [
+    {
+      "median": 153.9926526059492,
+      "cv": 17.54166851985386,
+      "count": 3448,
+      "ratio": 0.289026391002245
+    },
+    {
+      "median": 198.09567785503387,
+      "cv": 15.418918118033378,
+      "count": 3637,
+      "ratio": 0.37180266639144743
+    },
+    {
+      "median": 278.8126665413133,
+      "cv": 12.500832228242986,
+      "count": 3602,
+      "ratio": 0.5232991146814947
+    },
+    {
+      "median": 532.7978945865641,
+      "cv": 9.634770297054612,
+      "count": 3661,
+      "ratio": 1.0
+    },
+    {
+      "median": 1165.215491703223,
+      "cv": 6.5198964236096995,
+      "count": 3418,
+      "ratio": 2.18697465500947
+    },
+    {
+      "median": 2763.16137845464,
+      "cv": 5.239268231965598,
+      "count": 3474,
+      "ratio": 5.186134191837928
+    },
+    {
+      "median": 7041.355154858087,
+      "cv": 2.691174261937639,
+      "count": 3455,
+      "ratio": 13.215808895645088
+    },
+    {
+      "median": 9222.395651044235,
+      "cv": 1.327541352543892,
+      "count": 3413,
+      "ratio": 17.30936954659055
+    }
+  ],
+  "scatter": {
+    "FSCA": [
+      1.0,
+      253.0,
+      1023.0
+    ],
+    "FSCW": [
+      0.0,
+      212.0,
+      527.0
+    ]
+  },
+  "scatterAudit": {
+    "instrument": "Cytek xP3+: Rice Cytometer",
+    "all": {
+      "FSCA": {
+        "count": 33024,
+        "quantiles": [
+          1.0,
+          307.0,
+          1023.0
+        ],
+        "floorFraction": 0.08654312015503876,
+        "ceilingFraction": 0.3723049903100775,
+        "ceiling": 1023,
+        "interiorCount": 17871,
+        "interiorQuantiles": [
+          23.0,
+          83.0,
+          631.0
+        ],
+        "interiorSpread": 7.325301204819277
+      },
+      "FSCW": {
+        "count": 33024,
+        "quantiles": [
+          0.0,
+          214.0,
+          528.0
+        ],
+        "floorFraction": 0.14095809108527133,
+        "ceilingFraction": 6.056201550387597e-05,
+        "ceiling": 1023,
+        "interiorCount": 28367,
+        "interiorQuantiles": [
+          44.0,
+          229.0,
+          530.0
+        ],
+        "interiorSpread": 2.1222707423580784
+      }
+    },
+    "gated": {
+      "FSCA": {
+        "count": 28108,
+        "quantiles": [
+          1.0,
+          253.0,
+          1023.0
+        ],
+        "floorFraction": 0.08695033442436317,
+        "ceilingFraction": 0.36772449124804324,
+        "ceiling": 1023,
+        "interiorCount": 15328,
+        "interiorQuantiles": [
+          24.0,
+          82.0,
+          629.0
+        ],
+        "interiorSpread": 7.378048780487805
+      },
+      "FSCW": {
+        "count": 28108,
+        "quantiles": [
+          0.0,
+          212.0,
+          527.0
+        ],
+        "floorFraction": 0.13985342251316352,
+        "ceilingFraction": 0.0,
+        "ceiling": 1023,
+        "interiorCount": 24177,
+        "interiorQuantiles": [
+          40.0,
+          228.0,
+          529.0
+        ],
+        "interiorSpread": 2.1447368421052633
+      }
+    }
+  },
+  "revision": "0212f417a53b2fc76658d83b751b892f2d05f175"
+}

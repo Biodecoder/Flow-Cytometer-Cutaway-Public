@@ -1,0 +1,256 @@
+.aw {
+  --aw-ink: #202a31;
+  --aw-line: #c9cdc6;
+  --aw-blue: #174db4;
+  line-height: 1.4;
+  color: var(--aw-ink);
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+.aw * {
+  box-sizing: border-box;
+}
+.aw section {
+  background: #fcfcf7;
+  border: 1px solid var(--aw-line);
+  padding: clamp(14px, 2vw, 26px);
+  min-width: 0;
+}
+.aw h2,
+.aw h3 {
+  line-height: 1.06;
+  margin: 0;
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  font-weight: 600;
+  color: var(--aw-ink);
+}
+.aw h2 {
+  font-size: 32px;
+}
+.aw h3 {
+  font-size: 25px;
+  margin: 20px 0 8px;
+}
+.aw p {
+  margin: 12px 0;
+  font-size: 18px;
+}
+.aw-bar,
+.aw-notice,
+.aw-library-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.aw-bar {
+  border-bottom: 1px solid var(--aw-line);
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+.aw-bar > span,
+.aw-legend {
+  font-size: 16px;
+  color: #44525a;
+}
+.aw button,
+.aw select,
+.aw input:not([hidden]) {
+  font: inherit;
+  font-size: 18px;
+  color: var(--aw-ink);
+  background: #fffefa;
+  border: 1px solid #9aa39e;
+  border-radius: 3px;
+  min-height: 42px;
+  padding: 5px 10px;
+  max-width: 100%;
+}
+.aw button {
+  cursor: pointer;
+}
+.aw button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.aw button[aria-pressed='true'],
+.aw button.aw-primary {
+  color: #fff;
+  background: var(--aw-blue);
+  border-color: var(--aw-blue);
+}
+.aw :focus-visible {
+  outline: 3px solid #b66416;
+  outline-offset: 2px;
+}
+.aw-modes,
+.aw-legend,
+.aw-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.aw-modes {
+  margin: 12px 0;
+}
+.aw-controls {
+  align-items: flex-end;
+  gap: 12px;
+  margin: 12px 0;
+}
+.aw-controls label {
+  display: grid;
+  gap: 4px;
+  font-size: 18px;
+  min-width: 104px;
+}
+.aw-controls input {
+  width: 124px;
+}
+.aw fieldset {
+  border: 1px solid var(--aw-line);
+  margin: 12px 0 0;
+  min-width: 0;
+  padding: 12px;
+}
+.aw legend {
+  padding: 0 6px;
+}
+.aw-counts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(85px, 1fr));
+  border-top: 2px solid #526266;
+  border-bottom: 1px solid var(--aw-line);
+}
+.aw-counts div {
+  padding: 10px 12px;
+}
+.aw-counts strong {
+  display: block;
+  font-size: 28px;
+}
+.aw-counts span {
+  font-size: 16px;
+}
+.aw-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(275px, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.aw svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.aw-plot svg {
+  min-width: 530px;
+  cursor: crosshair;
+}
+.aw svg text {
+  font:
+    21px 'Atkinson Hyperlegible Next Variable',
+    sans-serif;
+  fill: #34454b;
+}
+.aw-gridline {
+  stroke: #cdd5d3;
+  stroke-width: 1;
+}
+.aw-gate {
+  stroke: #976a20;
+  stroke-width: 2;
+  stroke-dasharray: 6 4;
+  fill: #ccae5c;
+  fill-opacity: 0.08;
+}
+.aw-legend {
+  gap: 12px;
+}
+.aw-legend i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 100%;
+  margin-right: 5px;
+}
+.aw-scroll {
+  overflow: auto;
+  min-width: 0;
+  max-width: 100%;
+}
+.aw table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 18px;
+}
+.aw td,
+.aw th {
+  white-space: nowrap;
+  padding: 8px;
+  border-bottom: 1px solid var(--aw-line);
+}
+.aw th {
+  font-size: 16px;
+}
+.aw tr[data-selected='true'] {
+  background: #e6eef9;
+}
+.aw-facts {
+  margin: 12px 0;
+}
+.aw-facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid var(--aw-line);
+  padding: 4px;
+}
+.aw-facts dd {
+  margin: 0;
+}
+.aw-notice {
+  background: #e8eff9;
+  border-left: 4px solid var(--aw-blue);
+  padding: 14px;
+}
+.aw-library-row {
+  border-top: 1px solid var(--aw-line);
+  padding: 12px 0;
+}
+@media (max-width: 930px) {
+  .aw-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  .aw {
+    gap: 12px;
+  }
+  .aw-controls label {
+    min-width: 0;
+    flex: 1 1 115px;
+  }
+  .aw-controls select,
+  .aw-controls input {
+    width: 100%;
+  }
+  .aw-counts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .aw-counts div {
+    padding: 6px;
+  }
+  .aw-counts strong {
+    font-size: 24px;
+  }
+  .aw-bar {
+    align-items: baseline;
+  }
+}

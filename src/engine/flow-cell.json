@@ -1,0 +1,11 @@
+{
+  "violet": { "center": [0, 3.65, 0.8], "axialSigma": 0.0051, "lateralSigma": 0.144 },
+  "blue": { "center": [0, 3.45, 0.8], "axialSigma": 0.005, "lateralSigma": 0.156 },
+  "referenceSpeed": 0.5,
+  "beadDiameter": 0.0082,
+  "coreScale": 0.3,
+  "spotMagnification": 6,
+  "splitter": [2.64, 3.62, 0.015],
+  "filter": [2.64, 3.62, -0.225],
+  "photocathode": [2.64, 3.62, -0.36]
+}
